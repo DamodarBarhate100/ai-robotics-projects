@@ -22,9 +22,16 @@ The model is trained in Python, its learned parameters are exported into a C++ h
 
 V1 establishes the initial terrain-perception and embedded-inference baseline for future TerraNode development.
 
-![TerraNode V1 Rover](images/Class_grass.jpg)
+<p align="center">
+  <img src="Images/Rover%20Images/Class_grass.jpg"
+       alt="TerraNode V1 Rover"
+       width="600"
+       height="600">
+</p>
 
-*TerraNode V1 during outdoor testing.*
+<p align="center">
+  <em>TerraNode V1 during outdoor testing.</em>
+</p>
 
 ---
 
@@ -32,9 +39,9 @@ V1 establishes the initial terrain-perception and embedded-inference baseline fo
 
 **Watch the complete TerraNode V1 demonstration:**
 
-[![TerraNode V1 — Proprioceptive Terrain Classification on ESP32](https://img.youtube.com/vi/YOUTUBE_VIDEO_ID/hqdefault.jpg)](https://www.youtube.com/watch?v=YOUTUBE_VIDEO_ID)
+[![TerraNode V1 — Proprioceptive Terrain Classification on ESP32](https://img.youtube.com/vi/Xmbyhz4SYuo/hqdefault.jpg)](https://www.youtube.com/watch?v=Xmbyhz4SYuo)
 
-[Watch on YouTube](YOUTUBE_VIDEO_URL)
+[Watch on YouTube](https://youtu.be/Xmbyhz4SYuo)
 
 ---
 
@@ -219,20 +226,32 @@ These initial results provide a baseline for future experimentation. Additional 
 **Note:** Smooth Inclined was included in the five-condition profiling, but it is not included in the four-class confusion-matrix evaluation.
 
 ### 8.1 Terrain Feature Clusters
-
-![Terrain Feature Clusters](images/Terrain_Feature_Clusters.jpg)
+<p align="center">
+  <img src="Images/visualizations/Terrain_Feature_Clusters.png"
+       alt="TerraNode V1 Rover"
+       width="600"
+       height="600">
+</p>
 
 *Feature-space visualization showing terrain-related variation in Z-axis vibration and yaw-rate variability.*
 
 ### 8.2 Motor-Current Profile
-
-![Motor Current Profile](images/02_Motor_Current_Profile.png)
+<p align="center">
+  <img src="Images/visualizations/02_Motor_Current_Profile.png"
+       alt="TerraNode V1 Rover"
+       width="600"
+       height="600">
+</p>
 
 *Recorded motor-current profiles across the tested surface conditions.*
 
 ### 8.3 Confusion Matrix
-
-![Confusion Matrix](images/05_Confusion_Matrix_3.png)
+<p align="center">
+  <img src="Images/visualizations/05_Confusion_Matrix.png"
+       alt="TerraNode V1 Rover"
+       width="600"
+       height="600">
+</p>
 
 *Initial four-class evaluation showing 88.0% accuracy across 25 test runs.*
 
@@ -266,10 +285,5 @@ These are planned development objectives, not features completed in V1.
 
 ---
 
-## 11. Project Links
-
-**Full Demonstration:** [TerraNode V1 — YouTube](https://youtu.be/Xmbyhz4SYuo)
-
----
 
 *TerraNode V1 establishes the initial proprioceptive terrain-perception and on-device inference baseline. Mechanical refinement, broader evaluation and adaptive mobility remain part of its future development.*
