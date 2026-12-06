@@ -1,0 +1,15 @@
+# JARVIS CoreBoard — Rev 1.0
+## Assembly Instructions
+
+Assembly side: Top only.
+Assemble all specified SMD and through-hole components according to the BOM.
+C16: Do not populate (DNP).
+U2: ESP32 development board will be installed by the customer.
+U2 sockets: Assemble only the designated socket row. The remaining row will be hand-soldered by the customer.
+F1: Factory solder the fuse holder.
+F1-Fuse: Removable cartridge fuse; do not solder.
+Confirm component orientation and polarity before assembly.
+Request approval before making component substitutions.
+U2-S1 (pins 1–15): Factory assembly.
+U2-S2 (pins 16–30): Customer hand-soldering.
+U2 ESP32 module: Customer installation.

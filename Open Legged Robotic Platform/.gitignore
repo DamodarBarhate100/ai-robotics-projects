@@ -1,6 +1,22 @@
-# KiCad temporary and local files
+# KiCad local settings
 *.kicad_prl
-*.lck
-*-backups/
+*.kicad_prl~
 fp-info-cache
+
+# Backup and history files
 .history/
+*-backups/
+*.bak
+*.bck
+*.kicad_pcb~
+*.kicad_sch~
+
+# Temporary and lock files
+~*.lck
+*.tmp
+~$*
+
+# Operating system files
+.DS_Store
+Thumbs.db
+desktop.ini
