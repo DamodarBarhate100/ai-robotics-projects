@@ -104,7 +104,7 @@ The schematic integrates the power conversion stage, microcontroller interface, 
 
 The TPS56A37 regulator circuit is based on the manufacturer's reference design, with component selection and undervoltage settings adapted for the intended robotic application.
 
-[View complete schematic](docs/JARVIS CoreBoard - Rev 1.0_Schematic.pdf)
+[View complete schematic](docs/Schematic.pdf)
 
 ### Key Components
 
