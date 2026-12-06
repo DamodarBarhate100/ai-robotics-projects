@@ -106,6 +106,7 @@ The TPS56A37 regulator circuit is based on the manufacturer's reference design, 
 
 [View complete schematic](docs/Schematic.pdf)
 
+
 ### Key Components
 
 | Reference | Component | Function |
@@ -229,6 +230,31 @@ JARVIS CoreBoard - Rev 1.0/
 8. Run ERC and DRC before generating new manufacturing outputs.
 
 Custom libraries are included using project-relative paths to improve design portability.
+
+## Pre-Fabrication Design Refinement
+
+Following the initial design review, Revision 1.0 underwent targeted engineering improvements before prototype fabrication.
+
+### Implemented Improvements
+
+- Improved VIN copper-zone continuity.
+- Unified the 5 V power distribution region.
+- Improved switching-node copper geometry.
+- Added local ground stitching vias near filtering capacitors.
+- Updated ESP32 socket drill diameters from 0.80 mm to 1.02 mm.
+- Improved power distribution and component connectivity.
+- Regenerated fabrication and assembly documentation.
+- Completed ERC and DRC with zero reported errors and warnings.
+
+### Remaining Validation
+
+- Manufacturer DFM approval for 2 oz copper and fine-pitch clearances.
+- Verification of remaining high-current copper bottlenecks.
+- Power-ground return path characterization.
+- Buck converter load and thermal testing.
+- Servo transient response and locomotion experiments.
+
+**Current Status:** Design refinement completed — pending manufacturing approval, fabrication and hardware validation.
 
 ## 11. Design Verification
 

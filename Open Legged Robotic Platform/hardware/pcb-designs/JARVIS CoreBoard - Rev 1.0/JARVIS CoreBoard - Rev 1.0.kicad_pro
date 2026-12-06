@@ -588,7 +588,7 @@
     "last_paths": {
       "idf": "",
       "netlist": "",
-      "plot": "manufacturing/assembly/",
+      "plot": "manufacturing/gerbers/",
       "specctra_dsn": "",
       "step": "",
       "vrml": ""
