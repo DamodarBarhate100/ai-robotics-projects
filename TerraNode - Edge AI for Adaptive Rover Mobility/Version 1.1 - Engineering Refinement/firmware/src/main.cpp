@@ -4,14 +4,19 @@
 #include <Wire.h>
 #include "DataLogger.h"
 
+
 MotorController mc;
 INA219Sensor ina_;
 DataLogger logger;
-
 bool status_ina;
+
+constexpr uint8_t I2C_SDA = 21;
+constexpr uint8_t I2C_SCL = 22;
 bool status_logger;
+
+
 void setup(){
-    Wire.begin();
+    Wire.begin(I2C_SDA,I2C_SCL,100000);
     Serial.begin(115200);
     mc.initialize_motors();
     status_logger = logger.initialize_data_log();
@@ -23,6 +28,8 @@ void setup(){
         Serial.println("Failed to initialize INA219 Current Sensor");
     }
     delay(3000); 
+
+        
 }
 
 void loop() {
@@ -61,4 +68,4 @@ void loop() {
     }
 
     delay(300);
-}
+}   

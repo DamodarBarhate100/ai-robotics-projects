@@ -35,7 +35,7 @@ def generate_hackathon_visualizations():
     plt.figure(figsize=(10, 6))
     sns.violinplot(x=target_col, y="current_mean", data=df, palette="magma")
     plt.title("Motor Load (Friction) by Terrain")
-    plt.ylabel("Average Current Draw (Amps/Units)")
+    plt.ylabel("Average Current Draw (Amps)")
     plt.xlabel("Terrain Class")
     plt.tight_layout()
     plt.savefig(f"{output_dir}/02_Motor_Current_Profile.png", dpi=300)

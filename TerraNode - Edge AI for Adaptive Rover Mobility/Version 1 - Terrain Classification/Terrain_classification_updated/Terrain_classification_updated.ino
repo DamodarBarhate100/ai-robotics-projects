@@ -3,7 +3,6 @@
 #include "terrain_model.h"
 #include <SD.h>
 
-// Adding the Trained Machine Learning Model
 Eloquent::ML::Port::LogisticRegression softmax_model;
 
 int toggle_switch = 27;

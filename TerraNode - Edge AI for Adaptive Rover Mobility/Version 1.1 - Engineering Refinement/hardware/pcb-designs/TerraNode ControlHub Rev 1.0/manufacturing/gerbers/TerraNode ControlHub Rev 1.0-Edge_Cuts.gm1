@@ -1,0 +1,23 @@
+%TF.GenerationSoftware,KiCad,Pcbnew,10.0.6*%
+%TF.CreationDate,2026-12-09T01:12:38+05:30*%
+%TF.ProjectId,TerraNode ControlHub Rev 1.0,54657272-614e-46f6-9465-20436f6e7472,rev?*%
+%TF.SameCoordinates,Original*%
+%TF.FileFunction,Profile,NP*%
+%FSLAX46Y46*%
+G04 Gerber Fmt 4.6, Leading zero omitted, Abs format (unit mm)*
+G04 Created by KiCad (PCBNEW 10.0.6) date 2026-12-09 01:12:38*
+%MOMM*%
+%LPD*%
+G01*
+G04 APERTURE LIST*
+%TA.AperFunction,Profile*%
+%ADD10C,0.050000*%
+%TD*%
+G04 APERTURE END LIST*
+D10*
+X90750000Y-46195000D02*
+X203925000Y-46195000D01*
+X203925000Y-151370000D01*
+X90750000Y-151370000D01*
+X90750000Y-46195000D01*
+M02*
