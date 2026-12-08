@@ -1,10 +1,4 @@
 # TerraNode ControlHub — Rev 1.0
-
-![Revision](https://img.shields.io/badge/Revision-1.0-blue)
-![KiCad](https://img.shields.io/badge/KiCad-10.0-blue)
-![PCB](https://img.shields.io/badge/PCB-2_Layers-green)
-![Status](https://img.shields.io/badge/Status-Prototype_Design-orange)
-
 ## 1. Overview
 
 TerraNode ControlHub Rev 1.0 is a custom-designed embedded control board developed for the TerraNode adaptive terrain mobility rover.
@@ -246,12 +240,9 @@ Following fabrication and assembly, the board will undergo:
 
 ## 13. Known Limitations
 
-- L298N motor driver efficiency and thermal limitations.
 - Motor stall current and overload protection require validation.
 - LM2596 regulation may be affected by battery discharge and voltage sag.
-- INA219 measurement range depends on the installed shunt resistor.
 - High-current PCB routing requires thermal verification.
-- HC-SR04 operation at 3.3 V is module-dependent.
 - Physical hardware performance has not yet been experimentally validated.
 
 ## 14. Future Revision Improvements
@@ -261,11 +252,6 @@ Following fabrication and assembly, the board will undergo:
 - Optimized power distribution and high-current routing.
 - Dedicated encoder interfaces.
 - Dedicated IMU and additional sensor interfaces.
-- Improved voltage regulation efficiency.
-- Reverse-polarity and battery protection.
-- Reduced PCB dimensions.
-- Improved electromagnetic compatibility.
-- Further hardware integration and modular expansion.
 
 ---
 
