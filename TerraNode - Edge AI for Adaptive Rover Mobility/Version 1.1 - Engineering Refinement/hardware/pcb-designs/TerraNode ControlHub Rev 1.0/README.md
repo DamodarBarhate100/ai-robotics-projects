@@ -55,7 +55,7 @@ This revision is developed as part of **TerraNode Version 1.1 — Engineering Re
 | Board revision | Rev 1.0 |
 | Parent project version | Version 1.1 — Engineering Refinement |
 | Design software | KiCad 10.0 |
-| PCB dimensions | Approximately 109 × 105.2 mm |
+| PCB dimensions | Approximately 99 × 99 mm |
 | Copper layers | 2 |
 | Board thickness | 1.6 mm |
 | PCB material | FR4 — intended fabrication specification |
